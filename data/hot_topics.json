@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-03 08:00:22",
+  "update_time": "2026-12-03 08:01:23",
   "sources": [
     {
       "name": "微博热搜",
@@ -43,6 +43,13 @@
           "rank": 5,
           "title": "两办发文将探索延长义务教育年限",
           "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E5%8A%9E%E5%8F%91%E6%96%87%E5%B0%86%E6%8E%A2%E7%B4%A2%E5%BB%B6%E9%95%BF%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E5%B9%B4%E9%99%90",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 5,
+          "title": "云南白药守护每一份热爱",
+          "url": "https://s.weibo.com/weibo?q=%E4%BA%91%E5%8D%97%E7%99%BD%E8%8D%AF%E5%AE%88%E6%8A%A4%E6%AF%8F%E4%B8%80%E4%BB%BD%E7%83%AD%E7%88%B1",
           "hot": 0,
           "tag": ""
         },
@@ -132,15 +139,15 @@
         },
         {
           "rank": 18,
-          "title": "伊能静带恩利体验沈阳洗浴",
-          "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E8%83%BD%E9%9D%99%E5%B8%A6%E6%81%A9%E5%88%A9%E4%BD%93%E9%AA%8C%E6%B2%88%E9%98%B3%E6%B4%97%E6%B5%B4",
+          "title": "男子日本推人事件更多细节披露",
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E6%97%A5%E6%9C%AC%E6%8E%A8%E4%BA%BA%E4%BA%8B%E4%BB%B6%E6%9B%B4%E5%A4%9A%E7%BB%86%E8%8A%82%E6%8A%AB%E9%9C%B2",
           "hot": 0,
           "tag": ""
         },
         {
           "rank": 19,
-          "title": "男子日本推人事件更多细节披露",
-          "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E6%97%A5%E6%9C%AC%E6%8E%A8%E4%BA%BA%E4%BA%8B%E4%BB%B6%E6%9B%B4%E5%A4%9A%E7%BB%86%E8%8A%82%E6%8A%AB%E9%9C%B2",
+          "title": "许飞厉娜告密门时间线",
+          "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%91%8A%E5%AF%86%E9%97%A8%E6%97%B6%E9%97%B4%E7%BA%BF",
           "hot": 0,
           "tag": ""
         },
@@ -153,22 +160,22 @@
         },
         {
           "rank": 21,
+          "title": "伊能静带恩利体验沈阳洗浴",
+          "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E8%83%BD%E9%9D%99%E5%B8%A6%E6%81%A9%E5%88%A9%E4%BD%93%E9%AA%8C%E6%B2%88%E9%98%B3%E6%B4%97%E6%B5%B4",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 22,
           "title": "新疆鹅毛大雪原来是写实派",
           "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E7%96%86%E9%B9%85%E6%AF%9B%E5%A4%A7%E9%9B%AA%E5%8E%9F%E6%9D%A5%E6%98%AF%E5%86%99%E5%AE%9E%E6%B4%BE",
           "hot": 0,
           "tag": ""
         },
         {
-          "rank": 22,
+          "rank": 23,
           "title": "杨超越直播唱歌掉在线人数",
           "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E8%B6%85%E8%B6%8A%E7%9B%B4%E6%92%AD%E5%94%B1%E6%AD%8C%E6%8E%89%E5%9C%A8%E7%BA%BF%E4%BA%BA%E6%95%B0",
-          "hot": 0,
-          "tag": ""
-        },
-        {
-          "rank": 23,
-          "title": "许飞厉娜告密门时间线",
-          "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%91%8A%E5%AF%86%E9%97%A8%E6%97%B6%E9%97%B4%E7%BA%BF",
           "hot": 0,
           "tag": ""
         },
@@ -188,8 +195,8 @@
         },
         {
           "rank": 26,
-          "title": "李靓蕾每月21万花哪了",
-          "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E9%9D%93%E8%95%BE%E6%AF%8F%E6%9C%8821%E4%B8%87%E8%8A%B1%E5%93%AA%E4%BA%86",
+          "title": "父母未必真心希望你好",
+          "url": "https://s.weibo.com/weibo?q=%E7%88%B6%E6%AF%8D%E6%9C%AA%E5%BF%85%E7%9C%9F%E5%BF%83%E5%B8%8C%E6%9C%9B%E4%BD%A0%E5%A5%BD",
           "hot": 0,
           "tag": ""
         },
@@ -206,16 +213,9 @@
           "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8C%E5%9C%A8%E6%9A%97%E7%A4%BA%E4%BB%80%E4%B9%88",
           "hot": 0,
           "tag": ""
-        },
-        {
-          "rank": 29,
-          "title": "父母未必真心希望你好",
-          "url": "https://s.weibo.com/weibo?q=%E7%88%B6%E6%AF%8D%E6%9C%AA%E5%BF%85%E7%9C%9F%E5%BF%83%E5%B8%8C%E6%9C%9B%E4%BD%A0%E5%A5%BD",
-          "hot": 0,
-          "tag": ""
         }
       ],
-      "updated": "2026-12-03T08:00:15.117300+08:00"
+      "updated": "2026-12-03T08:01:15.506663+08:00"
     },
     {
       "name": "知乎热榜",
@@ -431,7 +431,7 @@
           "tag": ""
         }
       ],
-      "updated": "2026-12-03T08:00:17.375478+08:00"
+      "updated": "2026-12-03T08:01:17.832812+08:00"
     },
     {
       "name": "百度热搜",
@@ -647,7 +647,7 @@
           "tag": ""
         }
       ],
-      "updated": "2026-12-03T08:00:20.111479+08:00"
+      "updated": "2026-12-03T08:01:20.593114+08:00"
     },
     {
       "name": "抖音热点",
@@ -863,7 +863,7 @@
           "tag": ""
         }
       ],
-      "updated": "2026-12-03T08:00:21.155132+08:00"
+      "updated": "2026-12-03T08:01:21.593850+08:00"
     },
     {
       "name": "B站热门",
@@ -872,49 +872,49 @@
           "rank": 1,
           "title": "《我乘着风飞过来》素不相识的网友一人一句",
           "url": "https://www.bilibili.com/video/BV1Mr1ezGEva",
-          "hot": 939300,
+          "hot": 941005,
           "tag": "翻唱"
         },
         {
           "rank": 2,
           "title": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
           "url": "https://www.bilibili.com/video/BV1FR1azREJk",
-          "hot": 1187797,
+          "hot": 1189352,
           "tag": "美食记录"
         },
         {
           "rank": 3,
           "title": "【明日方舟】莫菲丝实战测评：实力为真神已至！至此明日方舟迎来了它最高的山，向下俯瞰众人吧，这是属于你的王朝！强烈推荐抽取！",
           "url": "https://www.bilibili.com/video/BV1tBkezYELo",
-          "hot": 248195,
+          "hot": 249443,
           "tag": "手机游戏"
         },
         {
           "rank": 4,
           "title": "DMSO为什么总是除不掉?",
           "url": "https://www.bilibili.com/video/BV1es1RzCEHr",
-          "hot": 1048737,
+          "hot": 1049824,
           "tag": "科工机械"
         },
         {
           "rank": 5,
           "title": "请出示证件！你面对的可能不是人类！",
           "url": "https://www.bilibili.com/video/BV1Yo1qzZEYh",
-          "hot": 716714,
+          "hot": 717182,
           "tag": "单机游戏"
         },
         {
           "rank": 6,
           "title": "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】",
           "url": "https://www.bilibili.com/video/BV1u91kzKEBj",
-          "hot": 145209,
+          "hot": 145447,
           "tag": "单机游戏"
         },
         {
           "rank": 7,
           "title": "今天吃梵高的蛋炒饭~~",
           "url": "https://www.bilibili.com/video/BV1ZZ1azQEkJ",
-          "hot": 1292888,
+          "hot": 1294366,
           "tag": "美食制作"
         },
         {
@@ -928,28 +928,28 @@
           "rank": 9,
           "title": "发狂的魔法少女！这种偶像如何处置？【小廉速运篇#2】",
           "url": "https://www.bilibili.com/video/BV1gY1CzzEfh",
-          "hot": 218171,
+          "hot": 218844,
           "tag": "单机游戏"
         },
         {
           "rank": 10,
           "title": "循环歌单|【AIZO】|“【会议战争の小曲】”",
           "url": "https://www.bilibili.com/video/BV1zJ1ez4Egt",
-          "hot": 430345,
+          "hot": 431383,
           "tag": "乐评盘点"
         },
         {
           "rank": 11,
           "title": "民主党还没正式登台，美国政府停摆危机再度来临？",
           "url": "https://www.bilibili.com/video/BV1KF1CzwE1x",
-          "hot": 549698,
+          "hot": 550718,
           "tag": "社科·法律·心理"
         },
         {
           "rank": 12,
           "title": "⚡逆 天 擎 天 柱⚡",
           "url": "https://www.bilibili.com/video/BV1Ua1XzcEdN",
-          "hot": 2603916,
+          "hot": 2604551,
           "tag": "影视剪辑"
         },
         {
@@ -963,42 +963,42 @@
           "rank": 14,
           "title": "探索女coser的家 作弊道具到底能有多离谱！",
           "url": "https://www.bilibili.com/video/BV1jr1kz5Ee4",
-          "hot": 387180,
+          "hot": 388021,
           "tag": "搞笑"
         },
         {
           "rank": 15,
           "title": "如果去纽约旅游但不去任何景点！还好不好玩？",
           "url": "https://www.bilibili.com/video/BV19g1vzHEMb",
-          "hot": 863808,
+          "hot": 864799,
           "tag": "短片"
         },
         {
           "rank": 16,
           "title": "比老师深陷危险",
           "url": "https://www.bilibili.com/video/BV1UokvzuEGf",
-          "hot": 390342,
+          "hot": 390614,
           "tag": "日常"
         },
         {
           "rank": 17,
           "title": "代驾生涯迎来解气的一集",
           "url": "https://www.bilibili.com/video/BV1tM1BznECX",
-          "hot": 436648,
+          "hot": 437108,
           "tag": "搞笑"
         },
         {
           "rank": 18,
           "title": "破防了！GTA6有多少人形神兽？【GTA6】神人解析",
           "url": "https://www.bilibili.com/video/BV1xc1CzhE62",
-          "hot": 198946,
+          "hot": 199663,
           "tag": "单机游戏"
         },
         {
           "rank": 19,
           "title": "【某幻】《隐藏真探》再返民国，活下去！",
           "url": "https://www.bilibili.com/video/BV1Qx1rzvEK8",
-          "hot": 386892,
+          "hot": 387184,
           "tag": "单机游戏"
         },
         {
@@ -1012,21 +1012,21 @@
           "rank": 21,
           "title": "此心已尽，此路无悔，此局皆好！",
           "url": "https://www.bilibili.com/video/BV1uT1QzbEmM",
-          "hot": 764732,
+          "hot": 765019,
           "tag": "校园学习"
         },
         {
           "rank": 22,
           "title": "大肥鱼：“今天吃橘子、玉米和布丁！”",
           "url": "https://www.bilibili.com/video/BV1KB1rztE4P",
-          "hot": 460363,
+          "hot": 461159,
           "tag": "喵星人"
         },
         {
           "rank": 23,
           "title": "朋友挽昼卡池十连五金，这是真吓哭了",
           "url": "https://www.bilibili.com/video/BV1Vx1Cz5EtR",
-          "hot": 446098,
+          "hot": 446648,
           "tag": "电子竞技"
         },
         {
@@ -1040,21 +1040,21 @@
           "rank": 25,
           "title": "我都被@爆了！这道水流为啥自己扭成了螺旋？",
           "url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
-          "hot": 1951591,
+          "hot": 1952076,
           "tag": "科学科普"
         },
         {
           "rank": 26,
           "title": "打招呼",
           "url": "https://www.bilibili.com/video/BV1SRkvzrEaZ",
-          "hot": 205337,
+          "hot": 206166,
           "tag": "日常"
         },
         {
           "rank": 27,
           "title": "中餐申遗成功！饱饱们，一不小心咱成了非遗传承人了？！",
           "url": "https://www.bilibili.com/video/BV1Qa1CzuEgu",
-          "hot": 356056,
+          "hot": 356555,
           "tag": "三农"
         },
         {
@@ -1068,18 +1068,18 @@
           "rank": 29,
           "title": "莫菲丝 VS 方舟精英BOSS，新神已至！【明日方舟】",
           "url": "https://www.bilibili.com/video/BV1CU1CztEjt",
-          "hot": 513377,
+          "hot": 513678,
           "tag": "手机游戏"
         },
         {
           "rank": 30,
           "title": "多 动 症 4.0（宋老虎番外篇）",
           "url": "https://www.bilibili.com/video/BV1dhyrzME9J",
-          "hot": 2694668,
+          "hot": 2695260,
           "tag": "鬼畜剧场"
         }
       ],
-      "updated": "2026-12-03T08:00:21.816125+08:00"
+      "updated": "2026-12-03T08:01:22.068000+08:00"
     },
     {
       "name": "IT之家",
@@ -1295,7 +1295,7 @@
           "tag": ""
         }
       ],
-      "updated": "2026-12-03T08:00:22.881696+08:00"
+      "updated": "2026-12-03T08:01:23.382652+08:00"
     }
   ]
 }
