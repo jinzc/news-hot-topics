@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-05 15:00:35",
+  "update_time": "2026-12-05 15:01:24",
   "sources": [
     {
       "name": "微博热搜",
@@ -26,6 +26,13 @@
           "tag": ""
         },
         {
+          "rank": 2,
+          "title": "亿起奔赴鸿蒙星光",
+          "url": "https://s.weibo.com/weibo?q=%E4%BA%BF%E8%B5%B7%E5%A5%94%E8%B5%B4%E9%B8%BF%E8%92%99%E6%98%9F%E5%85%89",
+          "hot": 0,
+          "tag": ""
+        },
+        {
           "rank": 3,
           "title": "天霸",
           "url": "https://s.weibo.com/weibo?q=%E5%A4%A9%E9%9C%B8",
@@ -48,15 +55,15 @@
         },
         {
           "rank": 6,
-          "title": "沈海高速起火货车司机已被控制",
-          "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%B5%B7%E7%81%AB%E8%B4%A7%E8%BD%A6%E5%8F%B8%E6%9C%BA%E5%B7%B2%E8%A2%AB%E6%8E%A7%E5%88%B6",
+          "title": "王楚然说和白敬亭撑一把伞淋了一路",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E8%AF%B4%E5%92%8C%E7%99%BD%E6%95%AC%E4%BA%AD%E6%92%91%E4%B8%80%E6%8A%8A%E4%BC%9E%E6%B7%8B%E4%BA%86%E4%B8%80%E8%B7%AF",
           "hot": 0,
           "tag": ""
         },
         {
           "rank": 7,
-          "title": "王楚然说和白敬亭撑一把伞淋了一路",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E8%AF%B4%E5%92%8C%E7%99%BD%E6%95%AC%E4%BA%AD%E6%92%91%E4%B8%80%E6%8A%8A%E4%BC%9E%E6%B7%8B%E4%BA%86%E4%B8%80%E8%B7%AF",
+          "title": "沈海高速起火货车司机已被控制",
+          "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%B5%B7%E7%81%AB%E8%B4%A7%E8%BD%A6%E5%8F%B8%E6%9C%BA%E5%B7%B2%E8%A2%AB%E6%8E%A7%E5%88%B6",
           "hot": 0,
           "tag": ""
         },
@@ -195,33 +202,236 @@
         },
         {
           "rank": 27,
-          "title": "田曦薇沈腾尖叫之夜双封面",
-          "url": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E6%B2%88%E8%85%BE%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%8F%8C%E5%B0%81%E9%9D%A2",
+          "title": "刘冲就VOGUE编辑挂人事件道歉",
+          "url": "https://s.weibo.com/weibo?q=%E5%88%98%E5%86%B2%E5%B0%B1VOGUE%E7%BC%96%E8%BE%91%E6%8C%82%E4%BA%BA%E4%BA%8B%E4%BB%B6%E9%81%93%E6%AD%89",
           "hot": 0,
           "tag": ""
         },
         {
           "rank": 28,
-          "title": "日本小林制药给我们敲响了警钟",
-          "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E7%BB%99%E6%88%91%E4%BB%AC%E6%95%B2%E5%93%8D%E4%BA%86%E8%AD%A6%E9%92%9F",
+          "title": "田曦薇沈腾尖叫之夜双封面",
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E6%B2%88%E8%85%BE%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%8F%8C%E5%B0%81%E9%9D%A2",
+          "hot": 0,
+          "tag": ""
+        }
+      ],
+      "updated": "2026-12-05T15:01:14.584931+08:00"
+    },
+    {
+      "name": "知乎热榜",
+      "items": [
+        {
+          "rank": 1,
+          "title": "如何评价 OpenAI 公开最新成果，宣称否定四维光滑庞加莱猜想？",
+          "url": "https://www.zhihu.com/question/2112495874643342726",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 2,
+          "title": "沈海高速吉坑隧道车祸致 26 人死亡，起火货车司机已被控制，事故责任该如何划分？将有几方被追责？",
+          "url": "https://www.zhihu.com/question/2112480869365593694",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 3,
+          "title": "比特币跌破43000美元，日内跌超16%，创2024年2月以来新低，还会持续下跌吗？",
+          "url": "https://www.zhihu.com/question/2112448347923669233",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 4,
+          "title": "怎样看待腾讯向员工致歉，取消对外部模型额度比例限制，承认前期调研不充分？",
+          "url": "https://www.zhihu.com/question/2112311755045070718",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 5,
+          "title": "小林制药保健品致数百人死亡、上千人肾损伤，暴露出哪些问题？跨境消费者被排除出赔偿名单，还能成功维权吗？",
+          "url": "https://www.zhihu.com/question/2112275417541501345",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 6,
+          "title": "怎么看 OpenAI 业绩暴雷不及预期， 2026 Q4 营收比预期低了 20%，连续两月没增长 ？",
+          "url": "https://www.zhihu.com/question/2112231007864803989",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 7,
+          "title": "如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？",
+          "url": "https://www.zhihu.com/question/2112199853606434033",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 8,
+          "title": "谷歌突然宣布淘汰P-256 CA证书，只留下三个多月的迁移时间，为什么会这样？AI 到底发现了什么？",
+          "url": "https://www.zhihu.com/question/2112199119024427845",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 9,
+          "title": "闲鱼等二手平台交易数据现身个税APP，平台称报送不等于征税，个人折价卖闲置不缴个税但应申报，如何解读？",
+          "url": "https://www.zhihu.com/question/2112189018922403135",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 10,
+          "title": "黄仁勋的美国参议院听证会为何议员会问出「猫王还活着吗」「晚上出发能登陆太阳吗」这种离谱问题？有何用意？",
+          "url": "https://www.zhihu.com/question/2112186142477111302",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 11,
+          "title": "短途蹭饭商务座将成历史，高铁商务座起步价100千米算，有车次30元商务座将涨至约200元，有何影响？",
+          "url": "https://www.zhihu.com/question/2112157116400247163",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 12,
+          "title": "DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？",
+          "url": "https://www.zhihu.com/question/2112152076054688842",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 13,
+          "title": "如何看待『中国光学工程学会』用「修仙」讲解物理爆火后，官方却突然叫停该项目？",
+          "url": "https://www.zhihu.com/question/2112144233972999685",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 14,
+          "title": "如何评价《一人之下》最新话：黑管儿就是张楚岚的爹？",
+          "url": "https://www.zhihu.com/question/2112078672291160766",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 15,
+          "title": "如何评价2026年12月米哈游《绝区零》3.4版本，新AI女角色Jinni？",
+          "url": "https://www.zhihu.com/question/2111948324542719974",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 16,
+          "title": "张展硕以3分31秒81破世界纪录，夺得短池世锦赛男子400米自由泳金牌，如何评价他的亮眼表现？",
+          "url": "https://www.zhihu.com/question/2111930470720201235",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 17,
+          "title": "对于「墓主人」而言，「盗墓」和「考古」有什么区别？",
+          "url": "https://www.zhihu.com/question/2111892482027938165",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 18,
+          "title": "路虎卫士倒车能爬上轿车车顶，这种越野能力放在城市道路上，到底是本事还是隐患？",
+          "url": "https://www.zhihu.com/question/2111562810194916086",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 19,
+          "title": "如何评价小米YU7GT 将于 2027 年 1 月 1 日起上调售价至 40.99 万元起？",
+          "url": "https://www.zhihu.com/question/2111075898581574010",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 20,
+          "title": "大批星二代依托父辈行业资源扎堆出道，观众真的会买账吗？",
+          "url": "https://www.zhihu.com/question/2109806720298112347",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 21,
+          "title": "国产 RPG《昭和米国物语》发售时间调整至 2027 年，你还会继续等待吗？",
+          "url": "https://www.zhihu.com/question/2108498880572700136",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 22,
+          "title": "我在体制内单位工作了十年，连续多次评为优秀获得嘉奖，前段时间单位提拔干部，我没获机会很失落应怎么办？",
+          "url": "https://www.zhihu.com/question/2106350314852967317",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 23,
+          "title": "士兵突击中，甘小宁因为没吃早饭和头天晚上站岗导致没去成老A，为啥不跟成才一样再来一次？",
+          "url": "https://www.zhihu.com/question/2095441877596125151",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 24,
+          "title": "怎么评价电影《欢迎来龙餐馆》？",
+          "url": "https://www.zhihu.com/question/2077584225365239416",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 25,
+          "title": "玻璃硬盘空间大，能不能代替普通硬盘？",
+          "url": "https://www.zhihu.com/question/2046112796560077627",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 26,
+          "title": "《西游记》中，真的是大海里是水，但龙宫内是干的吗？如果是的话，各个人物进龙宫时怎么晾干衣服？",
+          "url": "https://www.zhihu.com/question/1924912454988731256",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 27,
+          "title": "日本的地铁车站和民宅这么近距离是如何处理噪音和震动等问题的？",
+          "url": "https://www.zhihu.com/question/9311150998",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 28,
+          "title": "马的性子那么烈怎么被驯服的？",
+          "url": "https://www.zhihu.com/question/663075229",
           "hot": 0,
           "tag": ""
         },
         {
           "rank": 29,
-          "title": "加密货币市场大幅下跌",
-          "url": "https://s.weibo.com/weibo?q=%E5%8A%A0%E5%AF%86%E8%B4%A7%E5%B8%81%E5%B8%82%E5%9C%BA%E5%A4%A7%E5%B9%85%E4%B8%8B%E8%B7%8C",
+          "title": "为什么王漫妮在上海当个柜员，都能当出优越感，觉得比公务员强？",
+          "url": "https://www.zhihu.com/question/415822512",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 30,
+          "title": "正职领导与副职领导都想拉拢你，但是他们之间有矛盾，代表不同势力，作为下属怎么办？",
+          "url": "https://www.zhihu.com/question/408305777",
           "hot": 0,
           "tag": ""
         }
       ],
-      "updated": "2026-12-05T15:00:13.278021+08:00"
-    },
-    {
-      "name": "知乎热榜",
-      "items": [],
-      "updated": "2026-12-05T15:00:24.544663+08:00",
-      "error": "所有渠道均失败"
+      "updated": "2026-12-05T15:01:16.230657+08:00"
     },
     {
       "name": "百度热搜",
@@ -437,7 +647,7 @@
           "tag": ""
         }
       ],
-      "updated": "2026-12-05T15:00:28.439690+08:00"
+      "updated": "2026-12-05T15:01:20.487430+08:00"
     },
     {
       "name": "抖音热点",
@@ -653,7 +863,7 @@
           "tag": ""
         }
       ],
-      "updated": "2026-12-05T15:00:29.455799+08:00"
+      "updated": "2026-12-05T15:01:21.741058+08:00"
     },
     {
       "name": "B站热门",
@@ -662,49 +872,49 @@
           "rank": 1,
           "title": "直播回顾 | 年度前瞻·破界发布会",
           "url": "https://www.bilibili.com/video/BV1saktzVEHi",
-          "hot": 472967,
+          "hot": 475277,
           "tag": "影视剪辑"
         },
         {
           "rank": 2,
           "title": "嵌 套 机 枪",
           "url": "https://www.bilibili.com/video/BV147kWzTEkh",
-          "hot": 1515999,
+          "hot": 1518802,
           "tag": "单机游戏"
         },
         {
           "rank": 3,
           "title": "【胀相无伤宿傩】看好了，这就是你们的大哥！【B站AI创造公开赛】",
           "url": "https://www.bilibili.com/video/BV1t7kWzTEGk",
-          "hot": 64908,
+          "hot": 65213,
           "tag": "单机游戏"
         },
         {
           "rank": 4,
           "title": "【独家】《凡人修仙传之慕兰之战》第27集【总第203集】",
           "url": "https://www.bilibili.com/video/BV1Wgk4zzEPZ",
-          "hot": 2293222,
+          "hot": 2299535,
           "tag": "国产动画"
         },
         {
           "rank": 5,
           "title": "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
           "url": "https://www.bilibili.com/video/BV1gYkpzME33",
-          "hot": 270137,
+          "hot": 270622,
           "tag": "单机游戏"
         },
         {
           "rank": 6,
           "title": "一年一次，墨西哥人为什么在墓地过节？",
           "url": "https://www.bilibili.com/video/BV1bLkWzBEx3",
-          "hot": 1284708,
+          "hot": 1286951,
           "tag": "数码"
         },
         {
           "rank": 7,
           "title": "肥鱼，你校园跑怎么跑出第一宇宙速度的？【人和肥鱼07】【AI演绎小剧场】",
           "url": "https://www.bilibili.com/video/BV1qckxzdEdz",
-          "hot": 814204,
+          "hot": 816222,
           "tag": "日常"
         },
         {
@@ -718,21 +928,21 @@
           "rank": 9,
           "title": "【纪录片】守护解放西·传承季 第3集 停！越界了",
           "url": "https://www.bilibili.com/video/BV1awkHzzE9Y",
-          "hot": 1552787,
+          "hot": 1553601,
           "tag": "社会·美食·旅行"
         },
         {
           "rank": 10,
           "title": "【虎纹章鱼】哈基米音乐官方实录来啦！！",
           "url": "https://www.bilibili.com/video/BV1mVkyz8EvQ",
-          "hot": 2089307,
+          "hot": 2091609,
           "tag": "日常"
         },
         {
           "rank": 11,
           "title": "【mj】DC班拓展包：扎啤死劫",
           "url": "https://www.bilibili.com/video/BV1tfk2zqE8T",
-          "hot": 615567,
+          "hot": 617135,
           "tag": "VOCALOID·UTAU"
         },
         {
@@ -753,21 +963,21 @@
           "rank": 14,
           "title": "给大家看点花絮吧",
           "url": "https://www.bilibili.com/video/BV1qdkpzHEyo",
-          "hot": 971435,
+          "hot": 973180,
           "tag": "日常"
         },
         {
           "rank": 15,
           "title": "来借你玩两天",
           "url": "https://www.bilibili.com/video/BV1MBkszkE1j",
-          "hot": 612765,
+          "hot": 613975,
           "tag": "MAD·AMV"
         },
         {
           "rank": 16,
           "title": "请回到你日常生活的城市，与他相见……【世界之外 | 此情久长】",
           "url": "https://www.bilibili.com/video/BV1UVkHzwEEj",
-          "hot": 339199,
+          "hot": 342258,
           "tag": "出行"
         },
         {
@@ -781,35 +991,35 @@
           "rank": 18,
           "title": "《绝区零》挽昼高光展示 | 以『挽昼』之名",
           "url": "https://www.bilibili.com/video/BV1zDkaz2Eyc",
-          "hot": 178921,
+          "hot": 179331,
           "tag": "手机游戏"
         },
         {
           "rank": 19,
           "title": "黑夜版100人躲猫猫！奖金10万元！",
           "url": "https://www.bilibili.com/video/BV1UikpzNEa7",
-          "hot": 1384854,
+          "hot": 1387020,
           "tag": "日常"
         },
         {
           "rank": 20,
           "title": "【三国杀冥赵云PV】龙枪破冥狱，万罪皆当休！",
           "url": "https://www.bilibili.com/video/BV1b7kWzTEsy",
-          "hot": 305630,
+          "hot": 307177,
           "tag": "影视剪辑"
         },
         {
           "rank": 21,
           "title": "香港蔡天凤碎尸案：从案发到宣判，来龙去脉全解析",
           "url": "https://www.bilibili.com/video/BV1RukxznE3s",
-          "hot": 546538,
+          "hot": 547713,
           "tag": "人文历史"
         },
         {
           "rank": 22,
           "title": "【婚礼TV】不是！你真的懂结婚吗？？？",
           "url": "https://www.bilibili.com/video/BV1nbkWzfEZ9",
-          "hot": 1462770,
+          "hot": 1464540,
           "tag": "日常"
         },
         {
@@ -823,28 +1033,28 @@
           "rank": 24,
           "title": "第一次来俄罗斯，被陌生人邀请去家里住？",
           "url": "https://www.bilibili.com/video/BV1TCkszuECs",
-          "hot": 513708,
+          "hot": 514509,
           "tag": "日常"
         },
         {
           "rank": 25,
           "title": "我放歌应该没被发现吧",
           "url": "https://www.bilibili.com/video/BV13m1kzgEoc",
-          "hot": 1538678,
+          "hot": 1541087,
           "tag": "日常"
         },
         {
           "rank": 26,
           "title": "北方人做末日游戏belike：",
           "url": "https://www.bilibili.com/video/BV1vPkxz9EsP",
-          "hot": 836558,
+          "hot": 837436,
           "tag": "搞笑"
         },
         {
           "rank": 27,
           "title": "《神界》狱告",
           "url": "https://www.bilibili.com/video/BV1zcktzeED2",
-          "hot": 683333,
+          "hot": 683979,
           "tag": "单机游戏"
         },
         {
@@ -858,18 +1068,18 @@
           "rank": 29,
           "title": "【105分钟/MC大电影】在一个区块生存3000天后，它变成了....",
           "url": "https://www.bilibili.com/video/BV1XTk2zGEL3",
-          "hot": 1246894,
+          "hot": 1247652,
           "tag": "单机游戏"
         },
         {
           "rank": 30,
           "title": "觉醒了前世记忆",
           "url": "https://www.bilibili.com/video/BV1hJ1vzjEs9",
-          "hot": 5066156,
+          "hot": 5069565,
           "tag": "鬼畜调教"
         }
       ],
-      "updated": "2026-12-05T15:00:30.190654+08:00"
+      "updated": "2026-12-05T15:01:22.499198+08:00"
     },
     {
       "name": "IT之家",
@@ -1085,7 +1295,7 @@
           "tag": ""
         }
       ],
-      "updated": "2026-12-05T15:00:35.503943+08:00"
+      "updated": "2026-12-05T15:01:24.095819+08:00"
     }
   ]
 }
