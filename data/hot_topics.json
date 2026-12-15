@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-15 12:00:42",
+  "update_time": "2026-12-15 12:01:24",
   "sources": [
     {
       "name": "微博热搜",
@@ -26,6 +26,13 @@
           "tag": ""
         },
         {
+          "rank": 2,
+          "title": "张亮麻辣烫官宣张亮",
+          "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E4%BA%AE%E9%BA%BB%E8%BE%A3%E7%83%AB%E5%AE%98%E5%AE%A3%E5%BC%A0%E4%BA%AE",
+          "hot": 0,
+          "tag": ""
+        },
+        {
           "rank": 3,
           "title": "苹果国行Siri变跑马灯",
           "url": "https://s.weibo.com/weibo?q=%E8%8B%B9%E6%9E%9C%E5%9B%BD%E8%A1%8CSiri%E5%8F%98%E8%B7%91%E9%A9%AC%E7%81%AF",
@@ -48,8 +55,8 @@
         },
         {
           "rank": 5,
-          "title": "2026电影角色年终奖",
-          "url": "https://s.weibo.com/weibo?q=2026%E7%94%B5%E5%BD%B1%E8%A7%92%E8%89%B2%E5%B9%B4%E7%BB%88%E5%A5%96",
+          "title": "郭麒麟的本命金麒麟",
+          "url": "https://s.weibo.com/weibo?q=%E9%83%AD%E9%BA%92%E9%BA%9F%E7%9A%84%E6%9C%AC%E5%91%BD%E9%87%91%E9%BA%92%E9%BA%9F",
           "hot": 0,
           "tag": ""
         },
@@ -160,15 +167,15 @@
         },
         {
           "rank": 21,
-          "title": "男护工杀53岁女子前已写好遗书",
-          "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E6%8A%A4%E5%B7%A5%E6%9D%8053%E5%B2%81%E5%A5%B3%E5%AD%90%E5%89%8D%E5%B7%B2%E5%86%99%E5%A5%BD%E9%81%97%E4%B9%A6",
+          "title": "郭晶晶儿子神似霍英东",
+          "url": "https://s.weibo.com/weibo?q=%E9%83%AD%E6%99%B6%E6%99%B6%E5%84%BF%E5%AD%90%E7%A5%9E%E4%BC%BC%E9%9C%8D%E8%8B%B1%E4%B8%9C",
           "hot": 0,
           "tag": ""
         },
         {
           "rank": 22,
-          "title": "郭晶晶儿子神似霍英东",
-          "url": "https://s.weibo.com/weibo?q=%E9%83%AD%E6%99%B6%E6%99%B6%E5%84%BF%E5%AD%90%E7%A5%9E%E4%BC%BC%E9%9C%8D%E8%8B%B1%E4%B8%9C",
+          "title": "男护工杀53岁女子前已写好遗书",
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E6%8A%A4%E5%B7%A5%E6%9D%8053%E5%B2%81%E5%A5%B3%E5%AD%90%E5%89%8D%E5%B7%B2%E5%86%99%E5%A5%BD%E9%81%97%E4%B9%A6",
           "hot": 0,
           "tag": ""
         },
@@ -206,22 +213,225 @@
           "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E7%BB%BC%E8%89%BA%E5%8F%A3%E7%A2%91",
           "hot": 0,
           "tag": ""
+        }
+      ],
+      "updated": "2026-12-15T12:01:15.700495+08:00"
+    },
+    {
+      "name": "知乎热榜",
+      "items": [
+        {
+          "rank": 1,
+          "title": "如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？",
+          "url": "https://www.zhihu.com/question/2116092199033164333",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 2,
+          "title": "2627赛季NBA常规赛76 人 101:133 魔术，如何评价这场比赛？",
+          "url": "https://www.zhihu.com/question/2116082963037283307",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 3,
+          "title": "如何看待王楚钦发文总结 2026 年，称「追梦的路上总会起起伏伏，全新的王楚钦正在路上」？",
+          "url": "https://www.zhihu.com/question/2115902628739802149",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 4,
+          "title": "如何评价 Deepseek V4.1-Flash-1214？",
+          "url": "https://www.zhihu.com/question/2115879674416981763",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 5,
+          "title": "G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次G20峰会的看点有哪些？",
+          "url": "https://www.zhihu.com/question/2115872306731946888",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 6,
+          "title": "如何看待高市早苗抵达迈阿密后现场冷清没有红毯，遭日本网友群嘲别丢人了？",
+          "url": "https://www.zhihu.com/question/2115844135286600861",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 7,
+          "title": "浙江老伯一晚喝下两瓶无糖可乐，因糖尿病酮症酸中毒进 ICU ，血糖「爆表」真是无糖可乐的锅吗？",
+          "url": "https://www.zhihu.com/question/2115841861587943875",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 8,
+          "title": "男子捡到边牧后合拍视频成网红，两年后原主人来讨要，还起诉索要自媒体收益，原主人有权分享收益吗？",
+          "url": "https://www.zhihu.com/question/2115811038952276610",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 9,
+          "title": "现在回看穆里尼奥当年所谓「把曼联带到英超第二是我最大的成就」，是对曼联这几年光速坠落的预言吗？",
+          "url": "https://www.zhihu.com/question/2115810891908375693",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 10,
+          "title": "美国新版甲状腺癌指南遭154位中国专家质疑，体检查出 1 厘米以下的可疑甲状腺结节，到底要不要做穿刺？",
+          "url": "https://www.zhihu.com/question/2115787177712018398",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 11,
+          "title": "甘肃会宁 5.8 级地震已致 62 人遇难，为何感觉震级没有很高却有这么多伤亡？",
+          "url": "https://www.zhihu.com/question/2115765121440150619",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 12,
+          "title": "网友发现 GPT6.3-Astra 可以通过笔头的轨迹、声音等判断写字的内容，是真的吗？这是啥原理？",
+          "url": "https://www.zhihu.com/question/2115698343007593278",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 13,
+          "title": "中央气象台发布暴雪、冰冻双黄色预警，湖北多地紧急通知停课，目前情况如何？",
+          "url": "https://www.zhihu.com/question/2115520733996774046",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 14,
+          "title": "如何看待中芯国际谢志峰称：中国不需要千百家AI芯片公司，华为寒武纪足矣?",
+          "url": "https://www.zhihu.com/question/2115462933190816091",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 15,
+          "title": "如何看待冯骥称当下最重要的社会问题是因AI握有越来越大权力的人，如何看待剩下的全体同胞?",
+          "url": "https://www.zhihu.com/question/2115460419850655172",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 16,
+          "title": "如何看待AI每次推出新模型都有人要眩晕瘫坐这种现象?",
+          "url": "https://www.zhihu.com/question/2115416590548198808",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 17,
+          "title": "携带充电宝乘机新规征求意见，不只要求 3C 认证，还要符合新国标，新规将带来哪些影响？",
+          "url": "https://www.zhihu.com/question/2115401675871724851",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 18,
+          "title": "2026 年 G20 峰会主会场落地特朗普私人度假村，这一选址有哪些考量？",
+          "url": "https://www.zhihu.com/question/2115107471039657358",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 19,
+          "title": "国模不会死，但开源模式必死，你们怎么看？",
+          "url": "https://www.zhihu.com/question/2115079516548875913",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 20,
+          "title": "武汉一公园请五十只「打工鸭」上岗，专吃福寿螺，园方呼吁游客切勿投喂以免鸭群偷懒，效果咋样？能吃干净吗？",
+          "url": "https://www.zhihu.com/question/2114771688718193209",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 21,
+          "title": "高三儿子让我说谎请假，我该怎么教育？",
+          "url": "https://www.zhihu.com/question/2114331230724540015",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 22,
+          "title": "马斯克认为人类已进入AI奇点时代，5年到10年内可实现「全民极致高收入」，如何看待这一判断？",
+          "url": "https://www.zhihu.com/question/2114048141896971547",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 23,
+          "title": "董卓生前是否知道有人要搞刺杀？",
+          "url": "https://www.zhihu.com/question/2110374372187830092",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 24,
+          "title": "我的超能力是一次性收集周围半径3km内遗失无主的钞票（冷却时间一个月），我可以财富自由吗？",
+          "url": "https://www.zhihu.com/question/2097732642598924948",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 25,
+          "title": "为什么如今姥姥带娃的现象越来越普遍？",
+          "url": "https://www.zhihu.com/question/2083628807873884550",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 26,
+          "title": "奥尼尔、乔丹、杜兰特、库里、科比、詹姆斯六位超级球星首发必须裁掉一个，你会裁掉谁？",
+          "url": "https://www.zhihu.com/question/2068002227780899280",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 27,
+          "title": "大白菜有哪些特别好吃的做法？",
+          "url": "https://www.zhihu.com/question/1899223146080497817",
+          "hot": 0,
+          "tag": ""
         },
         {
           "rank": 28,
-          "title": "勇士vs灰熊",
-          "url": "https://s.weibo.com/weibo?q=%E5%8B%87%E5%A3%ABvs%E7%81%B0%E7%86%8A",
+          "title": "工作中特别不喜欢一个人，有必要翻脸吗？",
+          "url": "https://www.zhihu.com/question/1894735216964241359",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 29,
+          "title": "空调电辅热和制热不一样吗？为什么电辅热更费电？",
+          "url": "https://www.zhihu.com/question/6567881449",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 30,
+          "title": "为何李逍遥武功会突然变得那么高？",
+          "url": "https://www.zhihu.com/question/266969390",
           "hot": 0,
           "tag": ""
         }
       ],
-      "updated": "2026-12-15T12:00:15.207918+08:00"
-    },
-    {
-      "name": "知乎热榜",
-      "items": [],
-      "updated": "2026-12-15T12:00:35.843813+08:00",
-      "error": "所有渠道均失败"
+      "updated": "2026-12-15T12:01:17.888310+08:00"
     },
     {
       "name": "百度热搜",
@@ -437,7 +647,7 @@
           "tag": ""
         }
       ],
-      "updated": "2026-12-15T12:00:38.230388+08:00"
+      "updated": "2026-12-15T12:01:21.326329+08:00"
     },
     {
       "name": "抖音热点",
@@ -653,7 +863,7 @@
           "tag": ""
         }
       ],
-      "updated": "2026-12-15T12:00:40.315711+08:00"
+      "updated": "2026-12-15T12:01:22.589067+08:00"
     },
     {
       "name": "B站热门",
@@ -662,7 +872,7 @@
           "rank": 1,
           "title": "我算出了白银之城灰姑娘踩我有多痛？b站第一人",
           "url": "https://www.bilibili.com/video/BV1jiCtzeEjY",
-          "hot": 1082729,
+          "hot": 1087968,
           "tag": "单机游戏"
         },
         {
@@ -690,7 +900,7 @@
           "rank": 5,
           "title": "【勾指起誓】当我把同一套提示词分别交给gpt和claude做动画，谁更胜一筹？",
           "url": "https://www.bilibili.com/video/BV1kVCyzWEAd",
-          "hot": 625931,
+          "hot": 627848,
           "tag": "网络游戏"
         },
         {
@@ -704,7 +914,7 @@
           "rank": 7,
           "title": "扎啤小镇之我是鸡煲",
           "url": "https://www.bilibili.com/video/BV1iCCRzCESZ",
-          "hot": 226354,
+          "hot": 227726,
           "tag": "模玩·周边"
         },
         {
@@ -718,35 +928,35 @@
           "rank": 9,
           "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
           "url": "https://www.bilibili.com/video/BV1JGCQzMECs",
-          "hot": 2048558,
+          "hot": 2049606,
           "tag": "手机游戏"
         },
         {
           "rank": 10,
           "title": "我看这黑龙妹妹也是风韵犹存",
           "url": "https://www.bilibili.com/video/BV1k4CXz2EfS",
-          "hot": 310025,
+          "hot": 312663,
           "tag": "网络游戏"
         },
         {
           "rank": 11,
           "title": "从深圳打卡车直奔喀什，司机觉得我疯了？",
           "url": "https://www.bilibili.com/video/BV1LSC1zUEHi",
-          "hot": 273096,
+          "hot": 274400,
           "tag": "日常"
         },
         {
           "rank": 12,
           "title": "【真人版】假如绝区零里也有短视频",
           "url": "https://www.bilibili.com/video/BV1sXC2zvEsN",
-          "hot": 1044396,
+          "hot": 1045761,
           "tag": "综合"
         },
         {
           "rank": 13,
           "title": "19岁少年开直播枪击清真寺，遭持枪保安反杀“倒地哀嚎”！EP431",
           "url": "https://www.bilibili.com/video/BV1dFCXzNEmi",
-          "hot": 395918,
+          "hot": 397119,
           "tag": "社科·法律·心理"
         },
         {
@@ -760,14 +970,14 @@
           "rank": 15,
           "title": "登登三人行-聊聊黄仁勋",
           "url": "https://www.bilibili.com/video/BV1iGCmzQEPQ",
-          "hot": 380326,
+          "hot": 380923,
           "tag": "人文历史"
         },
         {
           "rank": 16,
           "title": "一个人去锦州溜达，3天吃了3顿烧烤认识了10个人",
           "url": "https://www.bilibili.com/video/BV1okCXziEv2",
-          "hot": 407755,
+          "hot": 409324,
           "tag": "出行"
         },
         {
@@ -795,14 +1005,14 @@
           "rank": 20,
           "title": "抗日神剧惊现全妆女弓箭手！300米开外一箭射死鬼子大佐！看呆了！",
           "url": "https://www.bilibili.com/video/BV1fBCCz7EHv",
-          "hot": 447544,
+          "hot": 448691,
           "tag": "影视杂谈"
         },
         {
           "rank": 21,
           "title": "【自制ai动画】聊斋系列之《陆判》（下）",
           "url": "https://www.bilibili.com/video/BV18DCDzpEkE",
-          "hot": 608771,
+          "hot": 610013,
           "tag": "影视剪辑"
         },
         {
@@ -816,7 +1026,7 @@
           "rank": 23,
           "title": "几行字能解决的事，我们折腾了几个月……",
           "url": "https://www.bilibili.com/video/BV1eQCRzMEGF",
-          "hot": 212345,
+          "hot": 212433,
           "tag": "数码"
         },
         {
@@ -830,21 +1040,21 @@
           "rank": 25,
           "title": "韩国机构预测：内存下跌66% 闪存下跌79%｜显卡日报12月14日",
           "url": "https://www.bilibili.com/video/BV1QfC1zrEhJ",
-          "hot": 692615,
+          "hot": 693516,
           "tag": "数码"
         },
         {
           "rank": 26,
           "title": "为了和爸妈旅行不吵架，我们想了一个好点子！（第二期）",
           "url": "https://www.bilibili.com/video/BV19MCnzzEFE",
-          "hot": 478706,
+          "hot": 479163,
           "tag": "出行"
         },
         {
           "rank": 27,
           "title": "【劳动消息018】咱妈喊你连休九天假！九天超长连假来了！",
           "url": "https://www.bilibili.com/video/BV19SCRzzE4G",
-          "hot": 305558,
+          "hot": 306324,
           "tag": "校园学习"
         },
         {
@@ -858,7 +1068,7 @@
           "rank": 29,
           "title": "12个不开火食谱合集，过好这个冬天~",
           "url": "https://www.bilibili.com/video/BV1tPCdzFEUQ",
-          "hot": 310944,
+          "hot": 311846,
           "tag": "美食制作"
         },
         {
@@ -869,7 +1079,7 @@
           "tag": "网络游戏"
         }
       ],
-      "updated": "2026-12-15T12:00:40.925081+08:00"
+      "updated": "2026-12-15T12:01:22.893318+08:00"
     },
     {
       "name": "IT之家",
@@ -1085,7 +1295,7 @@
           "tag": ""
         }
       ],
-      "updated": "2026-12-15T12:00:42.719129+08:00"
+      "updated": "2026-12-15T12:01:24.470281+08:00"
     }
   ]
 }
