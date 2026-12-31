@@ -1,5 +1,5 @@
 {
-  "update_time": "2027-01-01 02:00:41",
+  "update_time": "2027-01-01 02:01:21",
   "sources": [
     {
       "name": "微博热搜",
@@ -26,6 +26,13 @@
           "tag": ""
         },
         {
+          "rank": 2,
+          "title": "上美团外卖喝新年的第一杯奶茶",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E7%BE%8E%E5%9B%A2%E5%A4%96%E5%8D%96%E5%96%9D%E6%96%B0%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%AF%E5%A5%B6%E8%8C%B6",
+          "hot": 0,
+          "tag": ""
+        },
+        {
           "rank": 3,
           "title": "湖南卫视30年母带",
           "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%8630%E5%B9%B4%E6%AF%8D%E5%B8%A6",
@@ -43,13 +50,6 @@
           "rank": 5,
           "title": "马天宇晒后会友期合照",
           "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E5%A4%A9%E5%AE%87%E6%99%92%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%90%88%E7%85%A7",
-          "hot": 0,
-          "tag": ""
-        },
-        {
-          "rank": 5,
-          "title": "李宇春跨年舞台燃烧首演",
-          "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E5%AE%87%E6%98%A5%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E7%87%83%E7%83%A7%E9%A6%96%E6%BC%94",
           "hot": 0,
           "tag": ""
         },
@@ -111,36 +111,36 @@
         },
         {
           "rank": 14,
-          "title": "跨年文案",
-          "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E6%96%87%E6%A1%88",
-          "hot": 0,
-          "tag": ""
-        },
-        {
-          "rank": 15,
           "title": "肖战ending美成啥样了",
           "url": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98ending%E7%BE%8E%E6%88%90%E5%95%A5%E6%A0%B7%E4%BA%86",
           "hot": 0,
           "tag": ""
         },
         {
-          "rank": 16,
+          "rank": 15,
           "title": "张凌赫摘面纱已经成神了",
           "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%91%98%E9%9D%A2%E7%BA%B1%E5%B7%B2%E7%BB%8F%E6%88%90%E7%A5%9E%E4%BA%86",
           "hot": 0,
           "tag": ""
         },
         {
-          "rank": 17,
+          "rank": 16,
           "title": "跨年 吃葡萄",
           "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%20%E5%90%83%E8%91%A1%E8%90%84",
           "hot": 0,
           "tag": ""
         },
         {
-          "rank": 18,
+          "rank": 17,
           "title": "旧版iPhone零点击攻击",
           "url": "https://s.weibo.com/weibo?q=%E6%97%A7%E7%89%88iPhone%E9%9B%B6%E7%82%B9%E5%87%BB%E6%94%BB%E5%87%BB",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 18,
+          "title": "跨年文案",
+          "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E6%96%87%E6%A1%88",
           "hot": 0,
           "tag": ""
         },
@@ -153,43 +153,43 @@
         },
         {
           "rank": 20,
-          "title": "湖南卫视跨年演唱会",
-          "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-          "hot": 0,
-          "tag": ""
-        },
-        {
-          "rank": 21,
           "title": "许飞厉娜同台 气氛微妙",
           "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%90%8C%E5%8F%B0%20%E6%B0%94%E6%B0%9B%E5%BE%AE%E5%A6%99",
           "hot": 0,
           "tag": ""
         },
         {
-          "rank": 22,
-          "title": "薛之谦把万兽之王搬上跨年舞台",
-          "url": "https://s.weibo.com/weibo?q=%E8%96%9B%E4%B9%8B%E8%B0%A6%E6%8A%8A%E4%B8%87%E5%85%BD%E4%B9%8B%E7%8E%8B%E6%90%AC%E4%B8%8A%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0",
-          "hot": 0,
-          "tag": ""
-        },
-        {
-          "rank": 23,
+          "rank": 21,
           "title": "感觉章若楠的手要被捏断了",
           "url": "https://s.weibo.com/weibo?q=%E6%84%9F%E8%A7%89%E7%AB%A0%E8%8B%A5%E6%A5%A0%E7%9A%84%E6%89%8B%E8%A6%81%E8%A2%AB%E6%8D%8F%E6%96%AD%E4%BA%86",
           "hot": 0,
           "tag": ""
         },
         {
+          "rank": 22,
+          "title": "肖战神级骨相发力了",
+          "url": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E7%A5%9E%E7%BA%A7%E9%AA%A8%E7%9B%B8%E5%8F%91%E5%8A%9B%E4%BA%86",
+          "hot": 0,
+          "tag": ""
+        },
+        {
+          "rank": 23,
+          "title": "薛之谦把万兽之王搬上跨年舞台",
+          "url": "https://s.weibo.com/weibo?q=%E8%96%9B%E4%B9%8B%E8%B0%A6%E6%8A%8A%E4%B8%87%E5%85%BD%E4%B9%8B%E7%8E%8B%E6%90%AC%E4%B8%8A%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0",
+          "hot": 0,
+          "tag": ""
+        },
+        {
           "rank": 24,
-          "title": "名侦探柯南",
-          "url": "https://s.weibo.com/weibo?q=%E5%90%8D%E4%BE%A6%E6%8E%A2%E6%9F%AF%E5%8D%97",
+          "title": "湖南卫视跨年演唱会",
+          "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
           "hot": 0,
           "tag": ""
         },
         {
           "rank": 25,
-          "title": "2027壁纸",
-          "url": "https://s.weibo.com/weibo?q=2027%E5%A3%81%E7%BA%B8",
+          "title": "名侦探柯南",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%8D%E4%BE%A6%E6%8E%A2%E6%9F%AF%E5%8D%97",
           "hot": 0,
           "tag": ""
         },
@@ -202,20 +202,20 @@
         },
         {
           "rank": 27,
-          "title": "明天开始就是10后的天下了",
-          "url": "https://s.weibo.com/weibo?q=%E6%98%8E%E5%A4%A9%E5%BC%80%E5%A7%8B%E5%B0%B1%E6%98%AF10%E5%90%8E%E7%9A%84%E5%A4%A9%E4%B8%8B%E4%BA%86",
+          "title": "2027壁纸",
+          "url": "https://s.weibo.com/weibo?q=2027%E5%A3%81%E7%BA%B8",
           "hot": 0,
           "tag": ""
         },
         {
           "rank": 28,
-          "title": "客服说你以后上班的地方",
-          "url": "https://s.weibo.com/weibo?q=%E5%AE%A2%E6%9C%8D%E8%AF%B4%E4%BD%A0%E4%BB%A5%E5%90%8E%E4%B8%8A%E7%8F%AD%E7%9A%84%E5%9C%B0%E6%96%B9",
+          "title": "明天开始就是10后的天下了",
+          "url": "https://s.weibo.com/weibo?q=%E6%98%8E%E5%A4%A9%E5%BC%80%E5%A7%8B%E5%B0%B1%E6%98%AF10%E5%90%8E%E7%9A%84%E5%A4%A9%E4%B8%8B%E4%BA%86",
           "hot": 0,
           "tag": ""
         }
       ],
-      "updated": "2027-01-01T02:00:32.165047+08:00"
+      "updated": "2027-01-01T02:01:14.087641+08:00"
     },
     {
       "name": "知乎热榜",
@@ -431,7 +431,7 @@
           "tag": ""
         }
       ],
-      "updated": "2027-01-01T02:00:33.628465+08:00"
+      "updated": "2027-01-01T02:01:15.875611+08:00"
     },
     {
       "name": "百度热搜",
@@ -647,7 +647,7 @@
           "tag": ""
         }
       ],
-      "updated": "2027-01-01T02:00:36.900348+08:00"
+      "updated": "2027-01-01T02:01:18.587322+08:00"
     },
     {
       "name": "抖音热点",
@@ -863,7 +863,7 @@
           "tag": ""
         }
       ],
-      "updated": "2027-01-01T02:00:38.783946+08:00"
+      "updated": "2027-01-01T02:01:19.898404+08:00"
     },
     {
       "name": "B站热门",
@@ -872,35 +872,35 @@
           "rank": 1,
           "title": "【石流龙无伤宿傩】你这家伙……也太过甜美了吧！！！【B站AI创造公开赛】",
           "url": "https://www.bilibili.com/video/BV18h24zfEUV",
-          "hot": 42570,
+          "hot": 42722,
           "tag": "日常"
         },
         {
           "rank": 2,
           "title": "训练猛如虎，实战二百五",
           "url": "https://www.bilibili.com/video/BV1Aa1ZziEXf",
-          "hot": 1104806,
+          "hot": 1105005,
           "tag": "篮球"
         },
         {
           "rank": 3,
           "title": "【登陆少年】《ō、ó、ǒ、ò、o！》EP48 爱我你就抱抱我",
           "url": "https://www.bilibili.com/video/BV11k2SzSE39",
-          "hot": 152769,
+          "hot": 153265,
           "tag": "明星综合"
         },
         {
           "rank": 4,
           "title": "【独家】《第一序列 第二季》第4集 壁垒之内【12月国创】",
           "url": "https://www.bilibili.com/video/BV1Xu2TzGEWv",
-          "hot": 688004,
+          "hot": 688147,
           "tag": "国产动画"
         },
         {
           "rank": 5,
           "title": "“出生那年，我80岁”——《如果人生反着过》",
           "url": "https://www.bilibili.com/video/BV1rv2rzpEYd",
-          "hot": 1140268,
+          "hot": 1141456,
           "tag": "人力VOCALOID"
         },
         {
@@ -914,7 +914,7 @@
           "rank": 7,
           "title": "《猫咪代码详解》",
           "url": "https://www.bilibili.com/video/BV1xV2yzNEgS",
-          "hot": 2691284,
+          "hot": 2693844,
           "tag": "动物二创"
         },
         {
@@ -935,21 +935,21 @@
           "rank": 10,
           "title": "【4K 60帧】Chevy×于梓贝梦幻合唱启动的小曲，《______，启动！》【2026B站跨年晚会单品】",
           "url": "https://www.bilibili.com/video/BV19E21zSETt",
-          "hot": 286506,
+          "hot": 287171,
           "tag": "音乐现场"
         },
         {
           "rank": 11,
           "title": "严苛的训练几乎要了冰岛人的命 | 元旦快乐！【KARDS】",
           "url": "https://www.bilibili.com/video/BV15k2xzYEwQ",
-          "hot": 229991,
+          "hot": 230225,
           "tag": "桌游棋牌"
         },
         {
           "rank": 12,
           "title": "元旦快乐",
           "url": "https://www.bilibili.com/video/BV1r92SzGEbi",
-          "hot": 314884,
+          "hot": 315242,
           "tag": "短片"
         },
         {
@@ -970,7 +970,7 @@
           "rank": 15,
           "title": "【4K 60帧】殿堂级视听盛宴！周深一人分饰多角高燃演绎《Satisfied》【2026B站跨年晚会单品】",
           "url": "https://www.bilibili.com/video/BV13m22zSEJ1",
-          "hot": 173818,
+          "hot": 174215,
           "tag": "综艺"
         },
         {
@@ -991,14 +991,14 @@
           "rank": 18,
           "title": "《蓝色星原：旅谣》1.1版本PV | 吹向未来的风",
           "url": "https://www.bilibili.com/video/BV1hA22zSEsG",
-          "hot": 513696,
+          "hot": 515034,
           "tag": "手机游戏"
         },
         {
           "rank": 19,
           "title": "一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】",
           "url": "https://www.bilibili.com/video/BV1aK2UzxEdd",
-          "hot": 736628,
+          "hot": 736992,
           "tag": "人文历史"
         },
         {
@@ -1012,14 +1012,14 @@
           "rank": 21,
           "title": "春晚小品《美队与钢铁侠》-复联5 加长篇",
           "url": "https://www.bilibili.com/video/BV1E72BzMEK1",
-          "hot": 1869642,
+          "hot": 1870456,
           "tag": "鬼畜剧场"
         },
         {
           "rank": 22,
           "title": "2026年度最令人讨厌歌曲TOP10！",
           "url": "https://www.bilibili.com/video/BV1k12szrExA",
-          "hot": 238543,
+          "hot": 239133,
           "tag": "乐评盘点"
         },
         {
@@ -1040,46 +1040,46 @@
           "rank": 25,
           "title": "【邓肯】“南大碎尸案”破了？关于近期传言的汇总和分析",
           "url": "https://www.bilibili.com/video/BV1752mzwE7u",
-          "hot": 1026741,
+          "hot": 1026909,
           "tag": "人文历史"
         },
         {
           "rank": 26,
           "title": "卡芙卡的新艾利都奇遇：等等，你们这儿挨打的时候还能躲？！妈妈可爱捏~",
           "url": "https://www.bilibili.com/video/BV1w621ziEeM",
-          "hot": 1264288,
+          "hot": 1264983,
           "tag": "影视剪辑"
         },
         {
           "rank": 27,
           "title": "真正的埃及人怎么看《替法老疼的人》",
           "url": "https://www.bilibili.com/video/BV1jT2uzpEqU",
-          "hot": 4961070,
+          "hot": 4962091,
           "tag": "人文历史"
         },
         {
           "rank": 28,
           "title": "【4K 60帧】战歌响起！五月天阿信×BLG战队惊喜联动，《倔强》唱出永不服输的热血【2026B站跨年晚会单品】",
           "url": "https://www.bilibili.com/video/BV1Af2yzeEkc",
-          "hot": 279420,
+          "hot": 281703,
           "tag": "综艺"
         },
         {
           "rank": 29,
           "title": "🔔他予回声StarToU |「PH:X」实机舞台",
           "url": "https://www.bilibili.com/video/BV18h2PzhEx9",
-          "hot": 2239710,
+          "hot": 2241432,
           "tag": "综合"
         },
         {
           "rank": 30,
           "title": "我的第一个视频",
           "url": "https://www.bilibili.com/video/BV13H21zUESU",
-          "hot": 1440099,
+          "hot": 1440732,
           "tag": "日常"
         }
       ],
-      "updated": "2027-01-01T02:00:39.451044+08:00"
+      "updated": "2027-01-01T02:01:20.545623+08:00"
     },
     {
       "name": "IT之家",
@@ -1295,7 +1295,7 @@
           "tag": ""
         }
       ],
-      "updated": "2027-01-01T02:00:41.933528+08:00"
+      "updated": "2027-01-01T02:01:21.778883+08:00"
     }
   ]
 }
